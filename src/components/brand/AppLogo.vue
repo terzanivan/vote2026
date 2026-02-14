@@ -12,26 +12,27 @@ const props = withDefaults(defineProps<Props>(), {
 });
 
 const sizeClasses = {
-  sm: 'text-xl',
-  md: 'text-2xl',
-  lg: 'text-4xl'
-};
-
-const colorClasses = {
-  default: 'text-vote-navy',
-  light: 'text-white',
-  dark: 'text-vote-navy'
+  sm: 'h-6',
+  md: 'h-8',
+  lg: 'h-12'
 };
 
 const classes = computed(() => [
-  'font-black tracking-tighter transition-colors duration-200',
-  sizeClasses[props.size],
-  colorClasses[props.variant]
+  'inline-flex items-center transition-transform duration-200 hover:scale-105',
+]);
+
+const imgClasses = computed(() => [
+  'w-auto object-contain max-w-full',
+  sizeClasses[props.size]
 ]);
 </script>
 
 <template>
   <router-link to="/" :class="classes">
-    VOTE<span :class="variant === 'light' ? 'text-vote-green' : 'text-vote-green'">2026</span>
+    <img 
+      src="/logo.png" 
+      alt="VOTE2026 Logo"
+      :class="imgClasses"
+    />
   </router-link>
 </template>
