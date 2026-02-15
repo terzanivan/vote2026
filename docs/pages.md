@@ -7,7 +7,10 @@ This file contains page content definition. Under each H2 you will find a specif
 Agent instructions:
 This page shall contain:
 - an info chart constructed with vue-chartjs
-- 2 sections - one showing the damage that not voting causes, the other showing the benefits of voting. The content of both sections is in cards. In the first section the cards have a slightly red tint, in the second (positive) section, a slightly green tint. All cards should implement a flip on click functionality where the detailed explanation and body of the card is shown. The cards must communicate their interactivity by animation on hover
+- 3 sections 
+    1. showing the damage that not voting causes
+    2. shows the benefits of voting. The content of both sections is in cards. In the first section the cards have a slightly red tint, in the second (positive) section, a slightly green tint. All cards should implement a flip on click functionality where the detailed explanation and body of the card is shown. The cards must communicate their interactivity by animation on hover
+    3. shows common reasons people give for not voting
 
 This page is under the /why-vote path
 
@@ -62,3 +65,25 @@ This page is under the /why-vote path
 	> Да, системата е бавна. Да, промяната отнема време. Но всяка голяма промяна започва с избор. 1990 г. - избори. 2013 г. - протести + избори. 2025 г. - протести. 2026 г. - ? 
     
 6. Отговорът е в теб.
+
+### Причини да не гласуваш
+Agent instructions:
+This section shall contain
+- a set of accordeons each described as a separate bullet point
+1. 'Всички са еднакви' 
+	 > Отговор: Дори да са 90% еднакви, 10% разлика е огромна. Това е разликата между по-високи данъци или по-ниски. Между инвестиции в образование или не. Между борба с корупцията или статукво. Никой не е перфектен. Но избирай по-доброто, не чакай идеалното.
+    
+2. 'Нищо няма да се промени' 
+	> Отговор: Промяната никога не идва от един избор. Идва от последователност. Гласуваш веднъж - нищо. Гласуваш всеки път - системата започва да те слуша. Ако младите започнат да гласуват масово - младежките теми стават приоритет. Математика е.
+    
+3. 'Не разбирам от политика' 
+	 > Отговор: Не трябва да си експерт. Трябва да знаеш кое е важно за теб. Инфлацията те притеснява? Образованието? Корупцията? Гласувай за тези, които обещават да работят по тези теми. Проследявай и правят ли го наистина. Следващия път - реши дали да им дадеш втори шанс. Това е демокрация. Не трябва докторска степен.
+    
+4. 'Няма за кого да гласувам 
+	 > Отговор: Ок, нямаш любимец. Но имаш най-малко лош вариант. Гласувай за него. Или гласувай ПРОТИВ най-лошия - като гласуваш за най-вероятния му конкурент. Гласуването не е любов - то е стратегия. Избираш по-добрия от възможните, не мечтания.
+    
+5. 'Моят един глас няма значение' 
+	> Отговор: Всеки глас ПООТДЕЛНО няма значение. Но хиляди гласа - имат. И ти си един от хилядите. Погледни го така: ако 100,000 млади казват 'моят глас няма значение' и не гласуват - губим 100,000 гласа. Това е достатъчно да обърне избори. Твоят глас + моят глас + техният глас = ПРОМЯНА. 
+
+
+
