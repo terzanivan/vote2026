@@ -75,18 +75,18 @@ const testimonials = [
       class="relative h-screen min-h-[800px] flex items-center overflow-hidden border-b-4 border-vote-navy"
     >
       <!-- Background Matrix -->
-      <div class="absolute inset-0 z-0 bg-vote-navy">
+      <div class="absolute inset-0 z-0 bg-vote-navy/20">
         <img
           src="/images/landing_crowd.jpg"
           alt="Civic gathering"
-          class="h-full w-full object-cover opacity-40 mix-blend-luminosity grayscale contrast-125"
+          class="h-full w-full object-cover opacity-90 brightness-90 contrast-110"
         />
-        <!-- Grid Overlay -->
+        <!-- Grid Overlay (Lighter) -->
         <div
-          class="absolute inset-0 bg-[linear-gradient(rgba(0,255,65,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(0,255,65,0.03)_1px,transparent_1px)] bg-[size:40px_40px]"
+          class="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.05)_1px,transparent_1px)] bg-[size:40px_40px] mix-blend-overlay"
         ></div>
         <div
-          class="absolute inset-0 bg-gradient-to-t from-vote-navy via-transparent to-transparent"
+          class="absolute inset-0 bg-gradient-to-t from-vote-navy via-vote-navy/20 to-transparent"
         ></div>
       </div>
 
@@ -95,7 +95,7 @@ const testimonials = [
       >
         <!-- Status Indicator -->
         <div
-          class="inline-flex items-center gap-2 mb-8 border border-vote-green/30 bg-vote-green/10 px-4 py-2 self-start backdrop-blur-sm"
+          class="inline-flex items-center gap-2 mb-8 border border-vote-green/30 bg-vote-navy/80 px-4 py-2 self-start backdrop-blur-sm"
         >
           <div class="w-2 h-2 bg-vote-green rounded-full animate-pulse"></div>
           <span
@@ -105,20 +105,20 @@ const testimonials = [
         </div>
 
         <h1
-          class="font-heading font-black text-6xl sm:text-8xl md:text-9xl text-white uppercase leading-[0.85] tracking-tighter mb-8"
+          class="font-heading font-black text-6xl sm:text-8xl md:text-9xl text-white uppercase leading-[0.85] tracking-tighter mb-4 shadow-black drop-shadow-lg"
         >
           <span
-            class="block typewriter-effect w-min text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-400"
+            class="block typewriter-effect w-min text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-200"
           >
             Ние ще
           </span>
           <span class="block text-vote-green glitch-hover"> гласуваме. </span>
         </h1>
 
-        <div
-          class="max-w-2xl border-l-4 border-vote-red pl-6 py-2 mb-12 bg-black/40 backdrop-blur-sm"
-        >
-          <p class="text-xl sm:text-2xl text-gray-300 font-light italic">
+        <div class="max-w-4xl mb-12">
+          <p
+            class="font-heading font-black italic text-3xl sm:text-4xl md:text-5xl text-white uppercase tracking-tighter opacity-90 drop-shadow-md"
+          >
             А ти? Остават още:
           </p>
         </div>
