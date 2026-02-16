@@ -1,8 +1,5 @@
-Agent instructions:
-This file contains page content definition. Under each H2 you will find a specification on how to style and construct the page
-
-
 ## ЗАЩО Е ВАЖНО ДА ГЛАСУВАМЕ
+
 
 Agent instructions:
 This page shall contain:
@@ -84,6 +81,3 @@ This section shall contain
     
 5. 'Моят един глас няма значение' 
 	> Отговор: Всеки глас ПООТДЕЛНО няма значение. Но хиляди гласа - имат. И ти си един от хилядите. Погледни го така: ако 100,000 млади казват 'моят глас няма значение' и не гласуват - губим 100,000 гласа. Това е достатъчно да обърне избори. Твоят глас + моят глас + техният глас = ПРОМЯНА. 
-
-
-
