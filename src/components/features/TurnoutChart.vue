@@ -77,7 +77,7 @@ const chartOptions = computed<ChartOptions<"bar">>(() => ({
   },
   scales: {
     x: {
-      stacked: true,
+      stacked: false,
       grid: {
         color: "#e5e7eb",
         drawTicks: true,
@@ -91,7 +91,7 @@ const chartOptions = computed<ChartOptions<"bar">>(() => ({
       },
     },
     y: {
-      stacked: true,
+      stacked: false,
       grid: {
         color: "#e5e7eb",
       },

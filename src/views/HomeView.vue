@@ -100,7 +100,7 @@ const testimonials = [
           <div class="w-2 h-2 bg-vote-green rounded-full animate-pulse"></div>
           <span
             class="text-vote-green font-mono text-xs uppercase tracking-widest"
-            >System Alert: Low Turnout Detected</span
+            >Внимание: Ниска избирателна активност!</span
           >
         </div>
 
@@ -152,9 +152,10 @@ const testimonials = [
         class="absolute bottom-0 left-0 w-full bg-vote-green text-vote-navy py-2 font-mono text-sm uppercase tracking-widest overflow-hidden whitespace-nowrap border-t-2 border-vote-navy"
       >
         <div class="inline-block animate-marquee">
-          /// SYSTEM ALERT: VOTER TURNOUT CRITICAL /// 2026 ELECTION PROTOCOL
-          INITIATED /// YOUR VOTE IS REQUIRED /// SYSTEM ALERT: VOTER TURNOUT
-          CRITICAL /// 2026 ELECTION PROTOCOL INITIATED ///
+          /// ВНИМАНИЕ: ОПАСНО НИСКА ИЗБИРАТЕЛНА АКТИВНОСТ /// ДЕЙСТВИЕ:
+          ПОВИШАВАМЕ ИЗБИРАТЕЛНАТА АКТИВНОСТ /// ТЪРСИМ ТВОЯ ГЛАС /// ВНИМАНИЕ:
+          ОПАСНО НИСКА ИЗБИРАТЕЛНА АКТИВНОСТ /// ДЕЙСТВИЕ: ПОВИШАВАМЕ
+          ИЗБИРАТЕЛНАТА АКТИВНОСТ /// ТЪРСИМ ТВОЯ ГЛАС ///
         </div>
       </div>
     </section>
@@ -170,12 +171,12 @@ const testimonials = [
             <div
               class="absolute top-0 left-0 bg-vote-navy text-white text-xs font-mono px-2 py-1"
             >
-              FIG. 01: CIVIC DUTY
+              ФИГ. 01: ГРАЖДАНСКИ ДЪЛГ
             </div>
             <img
               src="/images/landing_vote.jpg"
               alt="Граждани обсъждат"
-              class="w-full grayscale contrast-125 hover:grayscale-0 transition-all duration-500"
+              class="w-full contrast-125 transition-all duration-500"
             />
             <!-- Decorative Crosshairs -->
             <div class="absolute -bottom-4 -right-4 text-vote-green text-4xl">
@@ -194,7 +195,7 @@ const testimonials = [
             <div
               class="font-mono text-sm text-vote-red uppercase tracking-wider border-b border-gray-200 pb-2"
             >
-              // ERROR: APATHY DETECTED
+              // ПРОБЛЕМ: ОБЩЕСТВЕНА АПАТИЯ
             </div>
 
             <div
