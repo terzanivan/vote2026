@@ -15,9 +15,24 @@ const router = createRouter({
       component: () => import("@/views/WhyVoteView.vue"),
     },
     {
-      path: "/faq",
-      name: "faq",
-      component: () => import("@/views/FAQView.vue"),
+      path: "/how-to-vote",
+      name: "how-to-vote",
+      component: () => import("@/views/HowToVoteView.vue"),
+    },
+    {
+      path: "/get-involved",
+      name: "get-involved",
+      component: () => import("@/views/GetInvolvedView.vue"),
+    },
+    {
+      path: "/about",
+      name: "about",
+      component: () => import("@/views/AboutView.vue"),
+    },
+    {
+      path: "/contact",
+      name: "contact",
+      component: () => import("@/views/ContactView.vue"),
     },
   ],
   scrollBehavior() {

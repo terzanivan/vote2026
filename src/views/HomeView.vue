@@ -10,18 +10,21 @@ const roadmapItems = [
     description:
       "Научете повече за нашата надпартийна мисия за повишаване на гражданската активност.",
     icon: Info,
+    to: "/about",
   },
   {
     title: "Значението на гласа",
     description:
       "Разберете как вашият индивидуален избор оформя колективното бъдеще.",
     icon: HelpCircle,
+    to: "/why-vote",
   },
   {
     title: "Процедури за гласуване",
     description:
       "Лесна и достъпна информация за това как да се регистрирате и да гласувате.",
     icon: GraduationCap,
+    to: "/how-to-vote",
   },
 ];
 
@@ -84,16 +87,21 @@ const testimonials = [
           </div>
 
           <div class="mt-12 flex flex-wrap gap-4">
-            <BaseButton variant="accent" size="lg" href="#about">
-              Научете повече
-            </BaseButton>
-            <BaseButton
-              variant="outline"
-              size="lg"
-              class="!border-white !text-white hover:!bg-white hover:!text-vote-navy"
-            >
-              Защо е важно?
-            </BaseButton>
+            <router-link to="/about">
+              <BaseButton variant="accent" size="lg" as="span">
+                Научете повече
+              </BaseButton>
+            </router-link>
+            <router-link to="/why-vote">
+              <BaseButton
+                variant="outline"
+                size="lg"
+                as="span"
+                class="!border-white !text-white hover:!bg-white hover:!text-vote-navy"
+              >
+                Защо е важно?
+              </BaseButton>
+            </router-link>
           </div>
         </div>
       </div>
@@ -140,8 +148,8 @@ const testimonials = [
               </p>
             </div>
             <div class="mt-10">
-              <router-link to="/why-vote"
-                ><BaseButton variant="primary" size="lg"
+              <router-link to="/why-vote">
+                <BaseButton variant="primary" size="lg" as="span"
                   >Вижте фактите</BaseButton
                 >
               </router-link>
@@ -217,17 +225,22 @@ const testimonials = [
           </p>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <BaseCard
+          <router-link
             v-for="item in roadmapItems"
             :key="item.title"
-            class="reveal-on-scroll"
+            :to="item.to"
+            class="block h-full"
           >
-            <template #icon>
-              <component :is="item.icon" class="h-10 w-10 text-vote-green" />
-            </template>
-            <template #title>{{ item.title }}</template>
-            <p class="text-gray-600">{{ item.description }}</p>
-          </BaseCard>
+            <BaseCard
+              class="reveal-on-scroll h-full hover:shadow-lg transition-shadow"
+            >
+              <template #icon>
+                <component :is="item.icon" class="h-10 w-10 text-vote-green" />
+              </template>
+              <template #title>{{ item.title }}</template>
+              <p class="text-gray-600">{{ item.description }}</p>
+            </BaseCard>
+          </router-link>
         </div>
       </div>
     </section>
@@ -299,15 +312,16 @@ const testimonials = [
               Тази пролет, ще останете ли отстрани или ще участвате в решението?
             </p>
             <div class="flex flex-wrap justify-center gap-6">
-              <router-link to="/why-vote"
-                ><BaseButton
+              <router-link to="/how-to-vote">
+                <BaseButton
                   variant="accent"
                   size="lg"
+                  as="span"
                   class="!px-12 !py-5 text-xl uppercase tracking-widest shadow-[0_0_30px_rgba(99,229,58,0.3)]"
                 >
                   НИЕ ИЗБРАХМЕ. НИЕ ЩЕ ГЛАСУВАМЕ. &rarr;
-                </BaseButton></router-link
-              >
+                </BaseButton>
+              </router-link>
             </div>
           </div>
         </div>

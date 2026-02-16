@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from "vue";
 
-import { MousePointerClickIcon, Circle } from "lucide-vue-next";
+import { MousePointerClickIcon } from "lucide-vue-next";
 interface Props {
   variant?: "loss" | "gain";
   title: string;
