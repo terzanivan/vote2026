@@ -27,16 +27,20 @@ const chartData = computed<ChartData<"bar">>(() => ({
   labels: turnoutData.map((d) => d.date),
   datasets: [
     {
-      label: "Гласували",
-      backgroundColor: "#0f2f64", // vote-navy
+      label: "АКТИВНИ ГЛАСОПОДАВАТЕЛИ",
+      backgroundColor: "#00ff41", // Terminal Green
+      borderColor: "#00ff41",
+      borderWidth: 1,
       data: turnoutData.map((d) => d.voted),
-      stack: "stack1",
+      barThickness: 20,
     },
     {
-      label: "Негласували",
-      backgroundColor: "#de3f35", // vote-red
+      label: "НЕАКТИВНИ (ЗАГУБА)",
+      backgroundColor: "#ff3333", // Alert Red
+      borderColor: "#ff3333",
+      borderWidth: 1,
       data: turnoutData.map((d) => d.notVoted),
-      stack: "stack2",
+      barThickness: 20,
     },
   ],
 }));
@@ -49,18 +53,24 @@ const chartOptions = computed<ChartOptions<"bar">>(() => ({
       position: "bottom",
       labels: {
         font: {
-          family: "Inter",
-          size: 14,
-          weight: "bold",
+          family: "'JetBrains Mono', monospace",
+          size: 12,
         },
+        color: "#051b3b",
+        boxWidth: 10,
         padding: 20,
       },
     },
     tooltip: {
+      backgroundColor: "rgba(5, 27, 59, 0.9)",
+      titleFont: { family: "'Oswald', sans-serif", size: 14 },
+      bodyFont: { family: "'JetBrains Mono', monospace", size: 12 },
+      borderColor: "#00ff41",
+      borderWidth: 1,
       callbacks: {
         label: (context) => {
           const value = context.raw as number;
-          return ` ${context.dataset.label}: ${value.toLocaleString("bg-BG")} души`;
+          return ` ${context.dataset.label}: ${value.toLocaleString("bg-BG")}`;
         },
       },
     },
@@ -69,13 +79,27 @@ const chartOptions = computed<ChartOptions<"bar">>(() => ({
     x: {
       stacked: true,
       grid: {
-        display: false,
+        color: "#e5e7eb",
+        drawTicks: true,
+      },
+      ticks: {
+        font: {
+          family: "'JetBrains Mono', monospace",
+          size: 10,
+        },
+        color: "#051b3b",
       },
     },
     y: {
       stacked: true,
-      beginAtZero: true,
+      grid: {
+        color: "#e5e7eb",
+      },
       ticks: {
+        font: {
+          family: "'JetBrains Mono', monospace",
+        },
+        color: "#051b3b",
         callback: (value) => `${(Number(value) / 1000000).toFixed(1)}M`,
       },
     },
@@ -84,7 +108,13 @@ const chartOptions = computed<ChartOptions<"bar">>(() => ({
 </script>
 
 <template>
-  <div class="h-[400px] md:h-[500px] w-full">
+  <div
+    class="h-[400px] md:h-[500px] w-full bg-white border border-gray-200 p-4 relative"
+  >
+    <!-- Technical Overlay -->
+    <div class="absolute top-2 left-2 text-[10px] font-mono text-gray-400">
+      FIG. 2.1: TURNOUT METRICS
+    </div>
     <Bar :data="chartData" :options="chartOptions" />
   </div>
 </template>

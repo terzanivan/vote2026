@@ -1,38 +1,35 @@
 <script setup lang="ts">
-import { computed } from 'vue';
+import { computed } from "vue";
 
 interface Props {
-  variant?: 'default' | 'light' | 'dark';
-  size?: 'sm' | 'md' | 'lg';
+  variant?: "default" | "light" | "dark";
+  size?: "sm" | "md" | "lg";
 }
 
 const props = withDefaults(defineProps<Props>(), {
-  variant: 'default',
-  size: 'md'
+  variant: "default",
+  size: "md",
 });
 
 const sizeClasses = {
-  sm: 'h-6',
-  md: 'h-8',
-  lg: 'h-12'
+  sm: "text-xl",
+  md: "text-2xl",
+  lg: "text-4xl",
 };
 
 const classes = computed(() => [
-  'inline-flex items-center transition-transform duration-200 hover:scale-105',
-]);
-
-const imgClasses = computed(() => [
-  'w-auto object-contain max-w-full',
-  sizeClasses[props.size]
+  "font-heading font-black tracking-tighter uppercase leading-none select-none",
+  props.variant === "light" ? "text-white" : "text-vote-navy",
+  sizeClasses[props.size],
 ]);
 </script>
 
 <template>
-  <router-link to="/" :class="classes">
-    <img 
-      src="/logo.png" 
-      alt="VOTE2026 Logo"
-      :class="imgClasses"
-    />
-  </router-link>
+  <div :class="classes">
+    <span :class="variant === 'dark' ? 'text-vote-navy' : 'text-white'"
+      >VOTE</span
+    >
+    <span class="text-vote-green">2026</span>
+    <span class="text-vote-red text-xs align-top ml-1">BG</span>
+  </div>
 </template>
